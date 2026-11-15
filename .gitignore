@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+.DS_Store
+# .gitignore tells Git which files to skip when you commit and push to GitHub. The leading dot makes it a “hidden” file on a Mac, so you may not see it in Finder, but it shows up in VS Code. In your project it will list things like:
+# venv/ is your virtual environment: huge, and rebuildable from requirements.txt
+# .env is where passwords and API keys will go later, which should never be uploaded to GitHub
+# __pycache__/ is temporary files Python generates automatically
+# .DS_Store is a junk file macOS scatters through folders
